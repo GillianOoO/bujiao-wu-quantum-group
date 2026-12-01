@@ -75,3 +75,7 @@ html[lang="en"] .recruit-head .eyebrow{letter-spacing:.06em}
 
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 html[lang="en"] .member.member-lead .member-en,html[lang="en"] .preprint-en{display:none}
+
+/* Authorship roles use the same symbols in both languages. */
+.authorship-note{font-size:.875rem;color:var(--muted);margin-top:8px;margin-bottom:24px}
+.author-marker{font-size:.8em;line-height:0;margin-left:.12em;color:var(--blue);font-weight:650}
