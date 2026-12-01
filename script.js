@@ -112,7 +112,7 @@ const languageTranslations = new Map(Object.entries({
   "期刊论文": "Journal Article",
   "会议论文": "Conference Paper",
   "预印本": "Preprint",
-  "收录截至2026年9月30日可核验的公开成果。更多个人研究成果见": "Includes publicly verifiable research outputs as of September 30, 2026. For more research outputs, see ",
+  "收录截至2026年11月15日可核验的公开成果。更多个人研究成果见": "Includes publicly verifiable research outputs as of November 15, 2026. For more research outputs, see ",
   "。": ".",
   "欢迎对量子计算与量子信息理论": "We welcome students and early-career researchers",
   "有兴趣的同学和青年研究者联系。": "interested in quantum computing and quantum information theory to contact us.",
